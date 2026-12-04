@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #263445;
+}
+
+header {
+    background: #176b87;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.container h1 {
+    text-align: center;
+    color: #176b87;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 12px 0 25px;
+    color: #64748b;
+}
+
+.fan-container {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 3 / 4;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.fan-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.hotspot {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 38px;
+    height: 38px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background: #176b87;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #555;
+}
+
+.hotspot:hover,
+.hotspot.aktif {
+    background: #f59e0b;
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.panel h2 {
+    color: #176b87;
+    margin-bottom: 10px;
+}
+
+#deskripsi {
+    margin-bottom: 20px;
+}
+
+.gejala {
+    display: block;
+    padding: 12px;
+    background: #f1f5f9;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.gejala input {
+    margin-right: 8px;
+}
+
+.btn {
+    background: #176b87;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #12546b;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+}
